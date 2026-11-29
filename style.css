@@ -148,6 +148,8 @@ section { padding: 56px 0; }
 }
 
 .hero-actions { margin-top: 8px; }
+.btn + .btn { margin-inline-start: 8px; }
+@media (max-width: 520px) { .btn + .btn { margin-inline-start: 0; margin-top: 10px; } }
 
 .btn {
   display: inline-block;

@@ -105,6 +105,8 @@ const WORKER_URL = "https://meeting-assistant.jawad-safdar226.workers.dev";
     const btn = document.getElementById("download-btn");
     const macBox = document.getElementById("mac-box");
     if (btn) btn.hidden = true;
+    const storeBtn = document.getElementById("store-btn");
+    if (storeBtn) storeBtn.hidden = true;
     if (macBox) macBox.hidden = false;
   }
 
